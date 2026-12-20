@@ -1,0 +1,91 @@
+name: Publish dissertation registry
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: dissertation-registry-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: read
+    env:
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      HF_HUB_DISABLE_XET: "1"
+      TOKENIZERS_PARALLELISM: "false"
+      OMP_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+    steps:
+      - name: Check out source code
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Install CPU inference dependencies
+        run: |
+          python -m pip install --disable-pip-version-check torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --disable-pip-version-check openpyxl==3.1.5 scikit-learn==1.7.2 sentence-transformers==5.1.2 transformers==4.57.1
+      - name: Generate the approved public JSON feed
+        env:
+          ONEDRIVE_EXCEL_URL: ${{ secrets.ONEDRIVE_EXCEL_URL }}
+        run: |
+          python scripts/build_registry.py --output "$RUNNER_TEMP/registry-site/dissertations.json"
+          cat > "$RUNNER_TEMP/registry-site/index.html" <<'HTML'
+          <!doctype html>
+          <html lang="el">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Δεδομένα διδακτορικών διατριβών ΤΘΣ</title>
+            <style>
+              body { margin: 4rem auto; max-width: 46rem; padding: 0 1.5rem; color: #233637; font: 1.05rem/1.65 system-ui, sans-serif; background: #f7f6f2; }
+              h1 { font-family: Georgia, serif; font-weight: normal; color: #285052; line-height: 1.15; }
+              a { color: #285052; text-underline-offset: .25em; }
+              nav { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 2rem; }
+            </style>
+          </head>
+          <body>
+            <h1>Μητρώο διδακτορικών διατριβών ΤΘΣ</h1>
+            <p>Δημόσια δεδομένα για την ενημέρωση της ιστοσελίδας διδακτορικών σπουδών του Τμήματος Θεατρικών Σπουδών ΕΚΠΑ.</p>
+            <nav aria-label="Σύνδεσμοι">
+              <a href="./dissertations.json">Δεδομένα JSON</a>
+              <a href="https://phd.theatre.uoa.gr/">Ιστοσελίδα διδακτορικών σπουδών</a>
+            </nav>
+          </body>
+          </html>
+          HTML
+          python -c 'import json, pathlib; p=pathlib.Path(__import__("os").environ["RUNNER_TEMP"])/"registry-site"; d=json.loads((p/"dissertations.json").read_text(encoding="utf-8")); assert d["schemaVersion"] == 1 and d["generatedAt"] and d["items"]; assert {x.name for x in p.iterdir()} == {"dissertations.json","index.html"}; print("Public package validated.")'
+      - name: Upload only the public output
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/registry-site
+          retention-days: 1
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy public JSON
+        id: deployment
+        uses: actions/deploy-pages@v4
