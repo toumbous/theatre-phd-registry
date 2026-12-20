@@ -1,6 +1,7 @@
 """Generate the shared TYPO3 JSON payload; never edit or upload the workbook."""
 import argparse
 from collections import Counter
+from datetime import datetime, timezone
 import json
 from pathlib import Path
 import re
@@ -114,7 +115,7 @@ def build_payload(rows, exercise_ai=False):
             "links": links,
             "classification": classification,
         })
-    payload = {"schemaVersion": 1, "groups": GROUPS, "items": items}
+    payload = {"schemaVersion": 1, "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"), "groups": GROUPS, "items": items}
     for number, ranked in enumerate(suggestions[len(pending):], 1):
         # Fictional test cases only. Never log actual register titles, names or URLs.
         print(f"Fictional example {number}: {ranked[0]['group']} / {ranked[1]['group']} (scores {ranked[0]['score']:.2f} / {ranked[1]['score']:.2f})")
