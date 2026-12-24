@@ -1,6 +1,9 @@
 name: Publish dissertation registry
 
 on:
+  push:
+    branches: [main]
+    paths: ['events.json', '.github/workflows/publish-registry.yml']
   workflow_dispatch:
   schedule:
     - cron: '17 * * * *'
@@ -45,6 +48,23 @@ jobs:
           ONEDRIVE_EXCEL_URL: ${{ secrets.ONEDRIVE_EXCEL_URL }}
         run: |
           python scripts/build_registry.py --output "$RUNNER_TEMP/registry-site/dissertations.json"
+          python - <<'PY'
+          import json, os, pathlib, re
+          from urllib.parse import urlsplit
+          rows = json.loads(pathlib.Path('events.json').read_text(encoding='utf-8'))
+          fields = {'person_id','person','activity','title','year','role','url'}
+          if not isinstance(rows, list):
+              raise ValueError('Expected an array of activities')
+          for row in rows:
+              if not isinstance(row, dict) or set(row) != fields or not all(isinstance(v,str) and v.strip() for v in row.values()):
+                  raise ValueError('Unexpected public activity fields')
+              url = urlsplit(row['url'])
+              if url.scheme not in ('http','https') or not url.hostname or url.username or not re.fullmatch('[0-9]{4}',row['year']):
+                  raise ValueError('Invalid source URL or year')
+          out = pathlib.Path(os.environ['RUNNER_TEMP']) / 'registry-site' / 'events.json'
+          out.write_text(json.dumps(rows, ensure_ascii=False), encoding='utf-8')
+          print(f'Validated {len(rows)} public activity records')
+          PY
           cat > "$RUNNER_TEMP/registry-site/index.html" <<'HTML'
           <!doctype html>
           <html lang="el">
@@ -63,13 +83,14 @@ jobs:
             <h1>Μητρώο διδακτορικών διατριβών ΤΘΣ</h1>
             <p>Δημόσια δεδομένα για την ενημέρωση της ιστοσελίδας διδακτορικών σπουδών του Τμήματος Θεατρικών Σπουδών ΕΚΠΑ.</p>
             <nav aria-label="Σύνδεσμοι">
-              <a href="./dissertations.json">Δεδομένα JSON</a>
+              <a href="./dissertations.json">Διατριβές JSON</a>
+              <a href="./events.json">Δραστηριότητες JSON</a>
               <a href="https://phd.theatre.uoa.gr/">Ιστοσελίδα διδακτορικών σπουδών</a>
             </nav>
           </body>
           </html>
           HTML
-          python -c 'import json, pathlib; p=pathlib.Path(__import__("os").environ["RUNNER_TEMP"])/"registry-site"; d=json.loads((p/"dissertations.json").read_text(encoding="utf-8")); assert d["schemaVersion"] == 1 and d["generatedAt"] and d["items"]; assert {x.name for x in p.iterdir()} == {"dissertations.json","index.html"}; print("Public package validated.")'
+          python -c 'import json, pathlib; p=pathlib.Path(__import__("os").environ["RUNNER_TEMP"])/"registry-site"; d=json.loads((p/"dissertations.json").read_text(encoding="utf-8")); assert d["schemaVersion"] == 1 and d["generatedAt"] and d["items"]; assert {x.name for x in p.iterdir()} == {"dissertations.json","index.html","events.json"}; print("Public package validated.")'
       - name: Upload only the public output
         uses: actions/upload-pages-artifact@v4
         with:
