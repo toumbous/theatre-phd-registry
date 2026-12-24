@@ -1,1 +1,551 @@
-[]
+[
+  {
+    "person_id": "PHD-0060",
+    "person": "Ιφιγένεια Καφετζοπούλου",
+    "activity": "pms-2022",
+    "title": "Συνέδριο Νέων Ερευνητών · Καμπανέλλης",
+    "year": "2022",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2022/2709_Kabanellis_programma.pdf#page=3"
+  },
+  {
+    "person_id": "PHD-0043",
+    "person": "Αγγελική Τρομπούκη",
+    "activity": "pms-2022",
+    "title": "Συνέδριο Νέων Ερευνητών · Καμπανέλλης",
+    "year": "2022",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2022/2709_Kabanellis_programma.pdf#page=3"
+  },
+  {
+    "person_id": "PHD-0011",
+    "person": "Κωνσταντία Νικολοπούλου",
+    "activity": "pms-2022",
+    "title": "Συνέδριο Νέων Ερευνητών · Καμπανέλλης",
+    "year": "2022",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2022/2709_Kabanellis_programma.pdf#page=3"
+  },
+  {
+    "person_id": "PHD-0005",
+    "person": "Αθανάσιος Χαλκιάς",
+    "activity": "pms-2022",
+    "title": "Συνέδριο Νέων Ερευνητών · Καμπανέλλης",
+    "year": "2022",
+    "role": "Προεδρία",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2022/2709_Kabanellis_programma.pdf#page=4"
+  },
+  {
+    "person_id": "PHD-0062",
+    "person": "Ελένη Ρουμπάνη",
+    "activity": "pms-2022",
+    "title": "Συνέδριο Νέων Ερευνητών · Καμπανέλλης",
+    "year": "2022",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2022/2709_Kabanellis_programma.pdf#page=8"
+  },
+  {
+    "person_id": "PHD-0005",
+    "person": "Αθανάσιος Χαλκιάς",
+    "activity": "pms-2022",
+    "title": "Συνέδριο Νέων Ερευνητών · Καμπανέλλης",
+    "year": "2022",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2022/2709_Kabanellis_programma.pdf#page=8"
+  },
+  {
+    "person_id": "PHD-0051",
+    "person": "Μαγδαληνή Ντούρου",
+    "activity": "pms-2022",
+    "title": "Συνέδριο Νέων Ερευνητών · Καμπανέλλης",
+    "year": "2022",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2022/2709_Kabanellis_programma.pdf#page=8"
+  },
+  {
+    "person_id": "PHD-0050",
+    "person": "Ειρήνη-Βαλεντίνα Ταμιωλάκη",
+    "activity": "pms-2022",
+    "title": "Συνέδριο Νέων Ερευνητών · Καμπανέλλης",
+    "year": "2022",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2022/2709_Kabanellis_programma.pdf#page=8"
+  },
+  {
+    "person_id": "PHD-0014",
+    "person": "Μαρία Σούμπερτ",
+    "activity": "pms-2022",
+    "title": "Συνέδριο Νέων Ερευνητών · Καμπανέλλης",
+    "year": "2022",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2022/2709_Kabanellis_programma.pdf#page=10"
+  },
+  {
+    "person_id": "PHD-0015",
+    "person": "Ελένη Λατανιώτη",
+    "activity": "pms-2022",
+    "title": "Συνέδριο Νέων Ερευνητών · Καμπανέλλης",
+    "year": "2022",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2022/2709_Kabanellis_programma.pdf#page=10"
+  },
+  {
+    "person_id": "PHD-0014",
+    "person": "Μαρία Σούμπερτ",
+    "activity": "pms-2022",
+    "title": "Συνέδριο Νέων Ερευνητών · Καμπανέλλης",
+    "year": "2022",
+    "role": "Προεδρία",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2022/2709_Kabanellis_programma.pdf#page=11"
+  },
+  {
+    "person_id": "PHD-0026",
+    "person": "Εύα Φρακτοπούλου",
+    "activity": "pms-2022",
+    "title": "Συνέδριο Νέων Ερευνητών · Καμπανέλλης",
+    "year": "2022",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2022/2709_Kabanellis_programma.pdf#page=11"
+  },
+  {
+    "person_id": "PHD-0024",
+    "person": "Αικατερίνη Δημητρακοπούλου",
+    "activity": "pms-2022",
+    "title": "Συνέδριο Νέων Ερευνητών · Καμπανέλλης",
+    "year": "2022",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2022/2709_Kabanellis_programma.pdf#page=11"
+  },
+  {
+    "person_id": "PHD-0040",
+    "person": "Ειρήνη Αρτοπούλου",
+    "activity": "pms-2023",
+    "title": "Συνέδριο Νέων Ερευνητών · Ποντίκας",
+    "year": "2023",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria/0510_Pontikas_programma.pdf#page=2"
+  },
+  {
+    "person_id": "PHD-0022",
+    "person": "Εμμανουήλ-Ηλίας Δαμασκηνός",
+    "activity": "pms-2023",
+    "title": "Συνέδριο Νέων Ερευνητών · Ποντίκας",
+    "year": "2023",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria/0510_Pontikas_programma.pdf#page=2"
+  },
+  {
+    "person_id": "PHD-0024",
+    "person": "Αικατερίνη Δημητρακοπούλου",
+    "activity": "pms-2023",
+    "title": "Συνέδριο Νέων Ερευνητών · Ποντίκας",
+    "year": "2023",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria/0510_Pontikas_programma.pdf#page=2"
+  },
+  {
+    "person_id": "PHD-0011",
+    "person": "Κωνσταντία Νικολοπούλου",
+    "activity": "pms-2023",
+    "title": "Συνέδριο Νέων Ερευνητών · Ποντίκας",
+    "year": "2023",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria/0510_Pontikas_programma.pdf#page=2"
+  },
+  {
+    "person_id": "PHD-0060",
+    "person": "Ιφιγένεια Καφετζοπούλου",
+    "activity": "pms-2023",
+    "title": "Συνέδριο Νέων Ερευνητών · Ποντίκας",
+    "year": "2023",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria/0510_Pontikas_programma.pdf#page=3"
+  },
+  {
+    "person_id": "PHD-0051",
+    "person": "Μαγδαληνή Ντούρου",
+    "activity": "pms-2023",
+    "title": "Συνέδριο Νέων Ερευνητών · Ποντίκας",
+    "year": "2023",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria/0510_Pontikas_programma.pdf#page=3"
+  },
+  {
+    "person_id": "PHD-0042",
+    "person": "Παύλος Σούλης",
+    "activity": "pms-2023",
+    "title": "Συνέδριο Νέων Ερευνητών · Ποντίκας",
+    "year": "2023",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria/0510_Pontikas_programma.pdf#page=3"
+  },
+  {
+    "person_id": "PHD-0047",
+    "person": "Δήμητρα Νικολοπούλου",
+    "activity": "pms-2023",
+    "title": "Συνέδριο Νέων Ερευνητών · Ποντίκας",
+    "year": "2023",
+    "role": "Εργαστήριο",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria/0510_Pontikas_programma.pdf#page=4"
+  },
+  {
+    "person_id": "PHD-0057",
+    "person": "Έλλη Μεϊμάρη",
+    "activity": "pms-2023",
+    "title": "Συνέδριο Νέων Ερευνητών · Ποντίκας",
+    "year": "2023",
+    "role": "Προεδρία",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria/0510_Pontikas_programma.pdf#page=5"
+  },
+  {
+    "person_id": "PHD-0055",
+    "person": "Αριστείδης Λαυρέντζος",
+    "activity": "pms-2023",
+    "title": "Συνέδριο Νέων Ερευνητών · Ποντίκας",
+    "year": "2023",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria/0510_Pontikas_programma.pdf#page=5"
+  },
+  {
+    "person_id": "PHD-0015",
+    "person": "Ελένη Λατανιώτη",
+    "activity": "pms-2023",
+    "title": "Συνέδριο Νέων Ερευνητών · Ποντίκας",
+    "year": "2023",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria/0510_Pontikas_programma.pdf#page=6"
+  },
+  {
+    "person_id": "PHD-0057",
+    "person": "Έλλη Μεϊμάρη",
+    "activity": "pms-2024",
+    "title": "Συνέδριο Νέων Ερευνητών · Μουρσελάς",
+    "year": "2024",
+    "role": "Προεδρία",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria_newn_ereynhtwn/2009_Moyrselas_programma.pdf#page=2"
+  },
+  {
+    "person_id": "PHD-0060",
+    "person": "Ιφιγένεια Καφετζοπούλου",
+    "activity": "pms-2024",
+    "title": "Συνέδριο Νέων Ερευνητών · Μουρσελάς",
+    "year": "2024",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria_newn_ereynhtwn/2009_Moyrselas_programma.pdf#page=2"
+  },
+  {
+    "person_id": "PHD-0022",
+    "person": "Εμμανουήλ-Ηλίας Δαμασκηνός",
+    "activity": "pms-2024",
+    "title": "Συνέδριο Νέων Ερευνητών · Μουρσελάς",
+    "year": "2024",
+    "role": "Προεδρία",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria_newn_ereynhtwn/2009_Moyrselas_programma.pdf#page=3"
+  },
+  {
+    "person_id": "PHD-0040",
+    "person": "Ειρήνη Αρτοπούλου",
+    "activity": "pms-2024",
+    "title": "Συνέδριο Νέων Ερευνητών · Μουρσελάς",
+    "year": "2024",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria_newn_ereynhtwn/2009_Moyrselas_programma.pdf#page=3"
+  },
+  {
+    "person_id": "PHD-0055",
+    "person": "Αριστείδης Λαυρέντζος",
+    "activity": "pms-2024",
+    "title": "Συνέδριο Νέων Ερευνητών · Μουρσελάς",
+    "year": "2024",
+    "role": "Προεδρία",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria_newn_ereynhtwn/2009_Moyrselas_programma.pdf#page=4"
+  },
+  {
+    "person_id": "PHD-0062",
+    "person": "Ελένη Ρουμπάνη",
+    "activity": "pms-2024",
+    "title": "Συνέδριο Νέων Ερευνητών · Μουρσελάς",
+    "year": "2024",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria_newn_ereynhtwn/2009_Moyrselas_programma.pdf#page=4"
+  },
+  {
+    "person_id": "PHD-0021",
+    "person": "Ελένη Μητροπούλου",
+    "activity": "pms-2024",
+    "title": "Συνέδριο Νέων Ερευνητών · Μουρσελάς",
+    "year": "2024",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria_newn_ereynhtwn/2009_Moyrselas_programma.pdf#page=4"
+  },
+  {
+    "person_id": "PHD-0022",
+    "person": "Εμμανουήλ-Ηλίας Δαμασκηνός",
+    "activity": "pms-2024",
+    "title": "Συνέδριο Νέων Ερευνητών · Μουρσελάς",
+    "year": "2024",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria_newn_ereynhtwn/2009_Moyrselas_programma.pdf#page=6"
+  },
+  {
+    "person_id": "PHD-0021",
+    "person": "Ελένη Μητροπούλου",
+    "activity": "pms-2024",
+    "title": "Συνέδριο Νέων Ερευνητών · Μουρσελάς",
+    "year": "2024",
+    "role": "Οργανωτική επιτροπή",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria_newn_ereynhtwn/2009_Moyrselas_programma.pdf#page=9"
+  },
+  {
+    "person_id": "PHD-0044",
+    "person": "Μαρίνα Μπεχράκη",
+    "activity": "pms-2024",
+    "title": "Συνέδριο Νέων Ερευνητών · Μουρσελάς",
+    "year": "2024",
+    "role": "Οργανωτική επιτροπή",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/drama-performance-education/uploads/ereyna/synedria_newn_ereynhtwn/2009_Moyrselas_programma.pdf#page=9"
+  },
+  {
+    "person_id": "PHD-0042",
+    "person": "Παύλος Σούλης",
+    "activity": "pms-2025",
+    "title": "Συνέδριο Νέων Ερευνητών · Μάτεσις",
+    "year": "2025",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2025/Programma_Synedrioy.pdf#page=3"
+  },
+  {
+    "person_id": "PHD-0043",
+    "person": "Αγγελική Τρομπούκη",
+    "activity": "pms-2025",
+    "title": "Συνέδριο Νέων Ερευνητών · Μάτεσις",
+    "year": "2025",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2025/Programma_Synedrioy.pdf#page=3"
+  },
+  {
+    "person_id": "PHD-0055",
+    "person": "Αριστείδης Λαυρέντζος",
+    "activity": "pms-2025",
+    "title": "Συνέδριο Νέων Ερευνητών · Μάτεσις",
+    "year": "2025",
+    "role": "Προεδρία",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2025/Programma_Synedrioy.pdf#page=3"
+  },
+  {
+    "person_id": "PHD-0025",
+    "person": "Χρήστος Προσύλης",
+    "activity": "pms-2025",
+    "title": "Συνέδριο Νέων Ερευνητών · Μάτεσις",
+    "year": "2025",
+    "role": "Προεδρία",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2025/Programma_Synedrioy.pdf#page=4"
+  },
+  {
+    "person_id": "PHD-0040",
+    "person": "Ειρήνη Αρτοπούλου",
+    "activity": "pms-2025",
+    "title": "Συνέδριο Νέων Ερευνητών · Μάτεσις",
+    "year": "2025",
+    "role": "Προεδρία",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2025/Programma_Synedrioy.pdf#page=5"
+  },
+  {
+    "person_id": "PHD-0024",
+    "person": "Αικατερίνη Δημητρακοπούλου",
+    "activity": "pms-2025",
+    "title": "Συνέδριο Νέων Ερευνητών · Μάτεσις",
+    "year": "2025",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2025/Programma_Synedrioy.pdf#page=5"
+  },
+  {
+    "person_id": "PHD-0021",
+    "person": "Ελένη Μητροπούλου",
+    "activity": "pms-2025",
+    "title": "Συνέδριο Νέων Ερευνητών · Μάτεσις",
+    "year": "2025",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2025/Programma_Synedrioy.pdf#page=6"
+  },
+  {
+    "person_id": "PHD-0037",
+    "person": "Βασιλική Μουρίκη",
+    "activity": "pms-2025",
+    "title": "Συνέδριο Νέων Ερευνητών · Μάτεσις",
+    "year": "2025",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2025/Programma_Synedrioy.pdf#page=6"
+  },
+  {
+    "person_id": "PHD-0025",
+    "person": "Χρήστος Προσύλης",
+    "activity": "pms-2025",
+    "title": "Συνέδριο Νέων Ερευνητών · Μάτεσις",
+    "year": "2025",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2025/Programma_Synedrioy.pdf#page=6"
+  },
+  {
+    "person_id": "PHD-0040",
+    "person": "Ειρήνη Αρτοπούλου",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=3"
+  },
+  {
+    "person_id": "PHD-0042",
+    "person": "Παύλος Σούλης",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=3"
+  },
+  {
+    "person_id": "PHD-0026",
+    "person": "Εύα Φρακτοπούλου",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=4"
+  },
+  {
+    "person_id": "PHD-0001",
+    "person": "Παρασκευή Κοψιά",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Προεδρία",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=4"
+  },
+  {
+    "person_id": "PHD-0024",
+    "person": "Αικατερίνη Δημητρακοπούλου",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Προεδρία",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=6"
+  },
+  {
+    "person_id": "PHD-0025",
+    "person": "Χρήστος Προσύλης",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=6"
+  },
+  {
+    "person_id": "PHD-0037",
+    "person": "Βασιλική Μουρίκη",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Προεδρία",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=7"
+  },
+  {
+    "person_id": "PHD-0024",
+    "person": "Αικατερίνη Δημητρακοπούλου",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=7"
+  },
+  {
+    "person_id": "PHD-0022",
+    "person": "Εμμανουήλ-Ηλίας Δαμασκηνός",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=7"
+  },
+  {
+    "person_id": "PHD-0037",
+    "person": "Βασιλική Μουρίκη",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Εισήγηση",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=7"
+  },
+  {
+    "person_id": "PHD-0024",
+    "person": "Αικατερίνη Δημητρακοπούλου",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Οργανωτική επιτροπή",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=8"
+  },
+  {
+    "person_id": "PHD-0001",
+    "person": "Παρασκευή Κοψιά",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Οργανωτική επιτροπή",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=8"
+  },
+  {
+    "person_id": "PHD-0058",
+    "person": "Γιώργος Λυμπέρης",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Οργανωτική επιτροπή",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=8"
+  },
+  {
+    "person_id": "PHD-0042",
+    "person": "Παύλος Σούλης",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Οργανωτική επιτροπή",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=8"
+  },
+  {
+    "person_id": "PHD-0014",
+    "person": "Μαρία Σούμπερτ",
+    "activity": "pms-2026",
+    "title": "Συνέδριο Νέων Ερευνητών · Αναγνωστάκη",
+    "year": "2026",
+    "role": "Οργανωτική επιτροπή",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2026/Programma_Loyla_Anagnostaki.pdf#page=8"
+  },
+  {
+    "person_id": "PHD-0025",
+    "person": "Χρήστος Προσύλης",
+    "activity": "prosylis-2025",
+    "title": "Ευμηλίδα, έλα όσο πιο γρήγορα μπορείς. Αρκέσιμος.",
+    "year": "2025",
+    "role": "Εκθέτων καλλιτέχνης",
+    "url": "https://www.theatre.uoa.gr/fileadmin/depts/theatre.uoa.gr/www/uploads/Anakoinwseis_-_Ekdilwseis/ekdilwseis/2025/Prosylis_Ekthesi_MouseioIstoriasTexnis_June_2025.pdf"
+  },
+  {
+    "person_id": "PHD-0048",
+    "person": "Στέλλα Ταμπού",
+    "activity": "arts-2026",
+    "title": "The Arts in Society — Modeling Life Systems: Art, Algorithms, Ecologies",
+    "year": "2026",
+    "role": "Emerging Scholar",
+    "url": "https://www.theatre.uoa.gr/anakoinoseis_kai_ekdiloseis/proboli_ekdilosis/21o_diethnes_synedrio_the_arts_in_society_modeling_life_systems_art_algorithms_ecologies"
+  },
+  {
+    "person_id": "PHD-0047",
+    "person": "Δήμητρα Νικολοπούλου",
+    "activity": "arts-2026",
+    "title": "The Arts in Society — Modeling Life Systems: Art, Algorithms, Ecologies",
+    "year": "2026",
+    "role": "Υπεύθυνη δράσης προπτυχιακών φοιτητών",
+    "url": "https://www.theatre.uoa.gr/anakoinoseis_kai_ekdiloseis/proboli_ekdilosis/21o_diethnes_synedrio_the_arts_in_society_modeling_life_systems_art_algorithms_ecologies"
+  }
+]
